@@ -1,0 +1,24 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+
+# ML outputs
+checkpoints/
+models/
+runs/
+wandb/
+
+# Large datasets
+data/
+datasets/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# IDE
+.vscode/
+.idea/

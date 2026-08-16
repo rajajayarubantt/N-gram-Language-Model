@@ -1,0 +1,11 @@
+N-GRAM LANGUAGE MODEL RESULTS
+============================================================
+
+Vocabulary size: 27
+Dataset samples: 260179
+
+TEST PERPLEXITY
+------------------------------------------------------------
+Bigram Perplexity: 2.4543561935424805
+Trigram Perplexity: 2.001167058944702
+5-gram Perplexity: 2.024094581604004

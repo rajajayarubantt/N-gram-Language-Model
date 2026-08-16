@@ -83,7 +83,7 @@ class Value:
     
     def sigmoid(self):
         x = self.data
-        s= 1/ 1+ math.exp(-x)
+        s= 1/ (1+ math.exp(-x))
         out = Value(s, (self, ), 'sigmoid')
 
         def _backward():

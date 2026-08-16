@@ -84,7 +84,7 @@ class Value:
     def sigmoid(self):
         x = self.data
         s= 1/ 1+ math.exp(-x)
-        out = Value(s, (self, ), 'relu')
+        out = Value(s, (self, ), 'sigmoid')
 
         def _backward():
             self.grad += (s*(1-s) )* out.grad
